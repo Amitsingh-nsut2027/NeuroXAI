@@ -1,0 +1,56 @@
+{
+  "image_source": "Testing/glioma/Te-gl_1.jpg",
+  "image_sha256": "a629aadd24c31daa08d9e79dce6c1dfcfa77ac95775b4683ec29663c61cbf9dd",
+  "checkpoint_sha256": "64f6861739582fe44227efe9f8014dee9c25e2586c0927fe74fd195a8e6416b9",
+  "class_order": [
+    "glioma",
+    "meningioma",
+    "notumor",
+    "pituitary"
+  ],
+  "probabilities": [
+    0.009427560493350029,
+    0.003376987297087908,
+    0.9329254031181335,
+    0.05426997318863869
+  ],
+  "predicted_class": "notumor",
+  "quick": false,
+  "explanations": [
+    {
+      "method": "Grad-CAM",
+      "target": 2,
+      "seconds": 0.8262348330026725,
+      "details": {
+        "score": "pre-softmax logit",
+        "layer": "conv5_block3_out",
+        "zero_map": false
+      }
+    },
+    {
+      "method": "LIME",
+      "target": 2,
+      "seconds": 87.6078328750009,
+      "details": {
+        "samples": 1000,
+        "seed": 42,
+        "baseline": "black RGB",
+        "surrogate_r2": 0.052726205652123825,
+        "local_prediction": 0.9943699384903473
+      }
+    },
+    {
+      "method": "SHAP",
+      "target": 2,
+      "seconds": 64.35918075000518,
+      "details": {
+        "max_evals": 990,
+        "seed": 42,
+        "baseline": "black RGB",
+        "base_probability": 0.04148370772600174,
+        "sum_contributions": 0.8914417512714863,
+        "additivity_error": 5.587935447692871e-08
+      }
+    }
+  ]
+}

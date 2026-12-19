@@ -1,0 +1,9 @@
+filepath,label,split,sha256,predicted_class,confidence,correct
+/kaggle/input/datasets/masoudnickparvar/brain-tumor-mri-dataset/Testing/glioma/Te-gl_153.jpg,glioma,Testing,e4c826d1c642943620536e30390234dcff241d558881b9e4a3f93eee955fe914,glioma,0.912231,True
+/kaggle/input/datasets/masoudnickparvar/brain-tumor-mri-dataset/Testing/glioma/Te-gl_181.jpg,glioma,Testing,53249590e4788e82e5c0072a2f295a3877a9df06afafc0b0243c7fec809adc4a,meningioma,0.9934028,False
+/kaggle/input/datasets/masoudnickparvar/brain-tumor-mri-dataset/Testing/meningioma/Te-me_139.jpg,meningioma,Testing,a2fc918d756b0a99e8786a7f76fadb9275b0ebb50a05839eb87fa7221c9da302,meningioma,0.68885475,True
+/kaggle/input/datasets/masoudnickparvar/brain-tumor-mri-dataset/Testing/meningioma/Te-me_195.jpg,meningioma,Testing,1ddf089894b0cf9d610c74ff342b9a6965147459bd2274bd3a84ffb32079761e,notumor,0.999464,False
+/kaggle/input/datasets/masoudnickparvar/brain-tumor-mri-dataset/Testing/notumor/Te-no_172.jpg,notumor,Testing,5bab6df61b4d5e3f1050adae311bb87b8c7d97566b601aa6367f126255c33375,notumor,0.9999999,True
+/kaggle/input/datasets/masoudnickparvar/brain-tumor-mri-dataset/Testing/notumor/Te-no_150.jpg,notumor,Testing,f6629f5b3b49068bdd0333bbc63419ec949a3708abc48627ca4aec75b2da79cb,meningioma,0.85055125,False
+/kaggle/input/datasets/masoudnickparvar/brain-tumor-mri-dataset/Testing/pituitary/Te-pi_279.jpg,pituitary,Testing,36e0ae9c7a5ad67d63e999c51bdcfed9f107a411b14ffe320a6deffcb58f7210,pituitary,0.9994832,True
+/kaggle/input/datasets/masoudnickparvar/brain-tumor-mri-dataset/Testing/pituitary/Te-pi_367.jpg,pituitary,Testing,f052675bca56cc91414511b6ee99d14dd8e2e3ab709152a2f1be38e8dff0a2cf,meningioma,0.72134316,False

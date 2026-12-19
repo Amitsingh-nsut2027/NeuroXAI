@@ -1,0 +1,7 @@
+21 tests passed (including real-image UI integration).
+Full test replay: 1579 image hashes verified; 100% archived class agreement.
+Accuracy: 1421/1579. Maximum confidence difference: 8.881674194327616e-06.
+Real-image Grad-CAM, LIME and SHAP completed at notebook defaults.
+SHAP additivity residual: 5.587935447692871e-08.
+LIME local R2: 0.052726205652123825 (low fit; interpret cautiously).
+Browser: upload, prediction, Grad-CAM, dashboard verification and limitations checked.

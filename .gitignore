@@ -1,0 +1,25 @@
+.venv/
+__pycache__/
+.pytest_cache/
+*.pyc
+.DS_Store
+models/*.keras
+reports/
+
+# Local runs, credentials and large research inputs
+.env
+.env.*
+.streamlit/secrets.toml
+*.keras
+*.h5
+*.hdf5
+*.npz.local
+*.zip
+/archive/
+/data/
+/dataset/
+/models/
+/output/
+/tmp/
+/.chart-data-*/
+.ipynb_checkpoints/

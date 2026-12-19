@@ -1,0 +1,3 @@
+Metric,Mean improvement,CI lower (95%),CI upper (95%),Images improved (%)
+Deletion improvement,0.079569265,0.059002211503684523,0.1003247894346714,80.0
+Insertion improvement,0.18777232,0.15026496313512325,0.22688414715230465,91.0
